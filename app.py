@@ -931,7 +931,7 @@ wake, show_text, rate = ss.get("wake", ss.get("pref_wake", False)), ss.get("show
 
 if ss.nav_page == "Voice Chat":
     st.markdown(f'<div class="title"><h1>{html.escape(agent_name)}</h1><p>Welcome, {html.escape(ss.auth["name"])}. '
-                'Talk naturally. Interrupt any time and she will stop, listen, then answer.</p></div>',
+                'Talk naturally. Interrupt any time and the assistant will stop, listen, then answer.</p></div>',
                 unsafe_allow_html=True)
     st.caption(f"Recognition language: {choice} · Change it in Languages")
     chips = [("Noise suppression", ns), ("Echo cancellation", ec), ("Auto gain", ag), ("Interruptions", True)]
