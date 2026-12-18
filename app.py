@@ -220,22 +220,22 @@ T = {
                fb="I heard: {q}. I couldn't find an answer. Sign in with an AI key for full conversation.",
                jokes=["Why do programmers prefer dark mode? Because light attracts bugs.",
                       "Why did the developer go broke? He used up all his cache."]),
-    "ur": dict(hi="السلام علیکم! میں آریا ہوں، آپ کی آواز والی معاون۔ میں آپ کی کیا مدد کر سکتی ہوں؟", time="اس وقت {t} بجے ہیں۔",
+    "ur": dict(hi="السلام علیکم! میں آریا ہوں، آپ کا وائس اسسٹنٹ۔ میں آپ کی کیا مدد کر سکتا ہوں؟", time="اس وقت {t} بجے ہیں۔",
                date="آج {d} ہے۔", name="میں آریا ہوں، ایک وائس ایجنٹ۔", thanks="خوش آمدید!", bye="خدا حافظ! پھر ملیں گے۔",
-               help="میں وقت اور تاریخ بتا سکتی ہوں، حساب کر سکتی ہوں، لطیفے سنا سکتی ہوں اور شور کم کر سکتی ہوں۔",
-               stop="ٹھیک ہے، میں خاموش ہوں۔", zero="صفر سے تقسیم نہیں ہو سکتی۔", eq="جواب ہے {r}۔",
+               help="میں وقت اور تاریخ بتا سکتا ہوں، حساب کر سکتا ہوں، لطیفے سنا سکتا ہوں اور شور کم کر سکتا ہوں۔",
+               stop="ٹھیک ہے، میں خاموش رہوں گا۔", zero="صفر سے تقسیم نہیں ہو سکتی۔", eq="جواب ہے {r}۔",
                fb="میں نے سنا: {q}۔",
                jokes=["استاد نے پوچھا: بتاؤ سب سے تیز چیز کیا ہے؟ شاگرد بولا: جناب، رزلٹ، کیونکہ آنے سے پہلے ہی سب کو پتا ہوتا ہے!",
                       "مریض نے ڈاکٹر سے کہا: مجھے بھولنے کی بیماری ہے۔ ڈاکٹر نے پوچھا: کب سے؟ مریض بولا: کب سے کیا؟"]),
     "pa": dict(hi="ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ ਆਰੀਆ ਹਾਂ, ਤੁਹਾਡੀ ਆਵਾਜ਼ ਵਾਲੀ ਸਹਾਇਕ। ਮੈਂ ਕਿਵੇਂ ਮਦਦ ਕਰਾਂ?", time="ਹੁਣ {t} ਵੱਜੇ ਹਨ।",
                date="ਅੱਜ {d} ਹੈ।", name="ਮੈਂ ਆਰੀਆ ਹਾਂ, ਇੱਕ ਵੌਇਸ ਏਜੰਟ।", thanks="ਕੋਈ ਗੱਲ ਨਹੀਂ!", bye="ਅਲਵਿਦਾ! ਫੇਰ ਮਿਲਾਂਗੇ।",
-               help="ਮੈਂ ਸਮਾਂ ਤੇ ਤਾਰੀਖ ਦੱਸ ਸਕਦੀ ਹਾਂ, ਹਿਸਾਬ ਕਰ ਸਕਦੀ ਹਾਂ, ਚੁਟਕਲੇ ਸੁਣਾ ਸਕਦੀ ਹਾਂ ਤੇ ਰੌਲਾ ਘਟਾ ਸਕਦੀ ਹਾਂ।",
-               stop="ਠੀਕ ਹੈ, ਮੈਂ ਚੁੱਪ ਹਾਂ।", zero="ਸਿਫ਼ਰ ਨਾਲ ਭਾਗ ਨਹੀਂ ਹੋ ਸਕਦਾ।", eq="ਜਵਾਬ ਹੈ {r}।",
+               help="ਮੈਂ ਸਮਾਂ ਤੇ ਤਾਰੀਖ ਦੱਸ ਸਕਦਾ ਹਾਂ, ਹਿਸਾਬ ਕਰ ਸਕਦਾ ਹਾਂ, ਚੁਟਕਲੇ ਸੁਣਾ ਸਕਦਾ ਹਾਂ ਤੇ ਰੌਲਾ ਘਟਾ ਸਕਦਾ ਹਾਂ।",
+               stop="ਠੀਕ ਹੈ, ਮੈਂ ਚੁੱਪ ਰਹਾਂਗਾ।", zero="ਸਿਫ਼ਰ ਨਾਲ ਭਾਗ ਨਹੀਂ ਹੋ ਸਕਦਾ।", eq="ਜਵਾਬ ਹੈ {r}।",
                fb="ਮੈਂ ਸੁਣਿਆ: {q}।", jokes=["ਅਧਿਆਪਕ ਨੇ ਪੁੱਛਿਆ: ਸਭ ਤੋਂ ਤੇਜ਼ ਕੀ ਹੈ? ਬੱਚਾ ਬੋਲਿਆ: ਜੀ, ਨਤੀਜਾ, ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਸਭ ਨੂੰ ਪਤਾ ਹੁੰਦਾ ਹੈ!"]),
     "es": dict(hi="¡Hola! Soy Aria, tu asistente de voz. ¿En qué puedo ayudarte?", time="Son las {t}.", date="Hoy es {d}.",
                name="Soy Aria, un agente de voz creado con Streamlit.", thanks="¡De nada!", bye="¡Adiós! Hasta pronto.",
                help="Puedo decir la hora y la fecha, hacer cálculos, contar chistes y limpiar el ruido.",
-               stop="De acuerdo, me quedo callada.", zero="No se puede dividir entre cero.", eq="El resultado es {r}.",
+               stop="De acuerdo, me quedo callado.", zero="No se puede dividir entre cero.", eq="El resultado es {r}.",
                fb="Escuché: {q}.", jokes=["¿Por qué los programadores prefieren el modo oscuro? Porque la luz atrae a los bichos.",
                                           "¿Qué le dice un bit a otro? Nos vemos en el bus."]),
     "ru": dict(hi="Здравствуйте! Я Ария, ваш голосовой помощник. Чем могу помочь?", time="Сейчас {t}.", date="Сегодня {d}.",
@@ -286,7 +286,7 @@ def validate_key(key):
 def login_screen():
     st.markdown(
         f'<div class="orb-wrap" style="height:260px"><div class="ring"></div><div class="ring r2"></div>'
-        f'<div class="ring r3"></div><div class="orb"><img src="{ROBOT_DATA_URI}" alt="ARIA robot companion"></div></div>'
+        f'<div class="ring r3"></div><div class="orb"><img src="{ROBOT_DATA_URI}" alt="Irfan Voice Studio assistant"></div></div>'
         f'<div class="lg-title"><h1>Welcome to {html.escape(ss.get("agent_name_pref") or "Irfan's Voice Agent")}</h1><p>Your multilingual voice agent</p></div>'
         '<div class="feat"><span>🎙️ Voice in</span><span>🔇 Noise cancellation</span>'
         '<span>🌍 10 languages</span><span>🔊 Voice out</span></div>',
@@ -435,12 +435,12 @@ const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filt
 const cut=(t,n)=>n>=t.length?t:t.slice(0,n).replace(/\s+\S*$/,'').trim();
 
 let awake=!C.wake,awakeTimer=null;
-const WAKE=/\b(hey|ok|okay|hi|oye|hola)\s+(aria|area|arya|ariya)\b|^\s*(aria|arya|ariya)\b|آریا|ария|ਆਰੀਆ/i;
+const WAKE=/\b(hey|ok|okay|hi|oye|hola)\s+(irfan|irfaan|aria|area|arya|ariya)\b|^\s*(irfan|irfaan|aria|arya|ariya)\b|عرفان|آریا|ария|ਆਰੀਆ/i;
 function setState(s){state=s;if(s!=='speaking'){vadMs=0;voiceGateUntil=0}app.className=s+(C.showText?'':' nolog');label.className='voice-status '+s;label.textContent=muted&&s==='listening'?'Microphone muted':((s==='listening'&&C.wake&&!awake)?L.sleeping:L[s]);$('muteb').disabled=!active;$('stopb').disabled=s!=='speaking'&&s!=='thinking'}
 function playbackDiag(event,id=spkId,details={}){console.info('[ARIA playback]',{event,responseId:id,engine:activePlaybackEngine,elapsedMs:responseStartedAt?Math.round(performance.now()-responseStartedAt):0,queueLength:audioEl?1:0,...details})}
 function touchAwake(){if(!C.wake)return;awake=true;clearTimeout(awakeTimer);awakeTimer=setTimeout(()=>{if(state==='listening'){awake=false;setState('listening')}else touchAwake()},C.awakeMs)}
 function note(t){$('note').textContent=t}
-function addMsg(who,text,cls,citations=[]){if(cls==='hint'&&!C.showText)note(text);const d=document.createElement('div');d.className='m '+who+(cls?' '+cls:'');d.dir='auto';const role=document.createElement('span');role.className='role';role.textContent=who==='u'?'You':'Aria';const body=document.createElement('div');body.className='message-text';body.textContent=text;body.dir='auto';d.append(role,body);if(who==='a'&&citations.length){const sources=document.createElement('div');sources.className='sources';const label=document.createElement('span');label.className='sources-label';label.textContent='Sources:';sources.append(label);citations.slice(0,3).forEach(c=>{const a=document.createElement('a');a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=c.title||new URL(c.url).hostname;sources.append(a)});d.append(sources);if(!C.showText)note('Sources: '+citations.slice(0,3).map(c=>c.title||new URL(c.url).hostname).join(' · '))}log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function addMsg(who,text,cls,citations=[]){if(cls==='hint'&&!C.showText)note(text);const d=document.createElement('div');d.className='m '+who+(cls?' '+cls:'');d.dir='auto';const role=document.createElement('span');role.className='role';role.textContent=who==='u'?'You':'Assistant';const body=document.createElement('div');body.className='message-text';body.textContent=text;body.dir='auto';d.append(role,body);if(who==='a'&&citations.length){const sources=document.createElement('div');sources.className='sources';const label=document.createElement('span');label.className='sources-label';label.textContent='Sources:';sources.append(label);citations.slice(0,3).forEach(c=>{const a=document.createElement('a');a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=c.title||new URL(c.url).hostname;sources.append(a)});d.append(sources);if(!C.showText)note('Sources: '+citations.slice(0,3).map(c=>c.title||new URL(c.url).hostname).join(' · '))}log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
 function fitCanvas(){const r=cv.getBoundingClientRect(),dpr=window.devicePixelRatio||1;cv.width=Math.max(1,Math.floor(r.width*dpr));cv.height=Math.max(1,Math.floor(r.height*dpr));g.setTransform(dpr,0,0,dpr,0,0)}
 new ResizeObserver(fitCanvas).observe(cv);window.addEventListener('resize',fitCanvas);fitCanvas();
 function drawWave(){
@@ -887,14 +887,14 @@ elif ss.nav_page == "Agent Settings":
         st.toggle("Show transcript on screen", ss.get("pref_show_text", False), key="show_text",
                   help="When off, the conversation transcript is hidden from view.")
     with st.expander("Agent Behavior", expanded=False):
-        st.toggle("Wake word: say “Hey Aria”", ss.get("pref_wake", False), key="wake",
+        st.toggle("Wake word: say “Hey Irfan”", ss.get("pref_wake", False), key="wake",
                   help="The assistant waits for its wake word, then listens for a short conversation.")
     st.caption("Changing a setting restarts the voice session. Headphones give the cleanest interruptions.")
 elif ss.nav_page == "Audio Settings":
     st.title("Audio Settings")
     with st.expander("Voice Processing", expanded=False):
         st.toggle("Noise suppression", ss.get("pref_ns", True), key="ns", help="Removes background noise from your microphone, live.")
-        st.toggle("Echo cancellation", ss.get("pref_ec", True), key="ec", help="Reduces Aria’s voice being picked up by your microphone.")
+        st.toggle("Echo cancellation", ss.get("pref_ec", True), key="ec", help="Reduces the assistant’s voice being picked up by your microphone.")
         st.toggle("Auto gain control", ss.get("pref_ag", True), key="ag")
         st.slider("Interruption sensitivity", 1, 10, ss.get("pref_sens", 6), key="sens",
                   help="Higher values make the assistant stop talking sooner when you speak.")
@@ -972,7 +972,7 @@ UI = {
              "pa": "ਗੱਲ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਮਾਈਕ ਦਬਾਓ", "es": "Toca el micrófono para empezar a hablar",
              "ru": "Нажмите на микрофон, чтобы начать"}.get(lang, "Tap the mic to start talking"),
     "listening": "Listening… speak any time",
-    "sleeping": "Say “Hey Aria”",
+    "sleeping": "Say “Hey Irfan”",
     "ready": agent_text["hi"],
     "yes": {"en": "Yes?", "ur": "جی؟", "pa": "ਜੀ?", "es": "¿Sí?", "ru": "Да?"}.get(lang, "Yes?"),
     "thinking": "Thinking…",
