@@ -43,7 +43,7 @@ THEMES = {
     },
 }
 try:
-    # Keep the sign-in screen aligned with the dark ARIA shell; once authenticated,
+    # Keep the sign-in screen aligned with the dark studio shell; once authenticated,
     # honor the user's selected Streamlit theme as before.
     THEME_NAME = "dark" if not st.session_state.get("auth") else ("light" if st.context.theme.type == "light" else "dark")
 except Exception:
@@ -396,7 +396,7 @@ canvas{width:100%;max-width:520px;height:54px}
 <div id="app" class="idle"><div class="stage">
   <div class="orb-wrap"><div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
     <button class="orb" id="orb" aria-label="Start or stop the conversation">
-      <img src="__ROBOT_IMAGE__" alt="ARIA robot companion">
+      <img src="__ROBOT_IMAGE__" alt="Irfan Voice Studio assistant">
     </button></div>
   <canvas id="cv" aria-hidden="true"></canvas>
   <div id="label" class="voice-status idle" role="status" aria-live="polite"></div>
@@ -410,7 +410,7 @@ canvas{width:100%;max-width:520px;height:54px}
     <div id="log" aria-live="polite" aria-relevant="additions text"></div>
   </section>
   <form class="text-entry" id="textform" aria-label="Send a text message">
-    <input id="textinput" type="text" autocomplete="off" placeholder="Type a message to Aria…" aria-label="Message Aria">
+    <input id="textinput" type="text" autocomplete="off" placeholder="Type a message to the assistant…" aria-label="Message the assistant">
     <button type="submit" class="primary">Send</button>
   </form>
 </div>
